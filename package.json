@@ -1,6 +1,6 @@
 {
   "name": "b2sharebridge",
-  "version": "6.0.0",
+  "version": "6.0.1",
   "private": true,
   "description": "An app to connect b2drop with b2share",
   "homepage": "https://github.com/EUDAT-B2DROP/b2sharebridge",
@@ -27,7 +27,7 @@
   "dependencies": {
     "@nextcloud/axios": "^2",
     "@nextcloud/browserslist-config": "^3",
-    "@nextcloud/dialogs": "^7",
+    "@nextcloud/dialogs": "^8",
     "@nextcloud/files": "^4",
     "@nextcloud/logger": "^3",
     "@nextcloud/router": "^3",
@@ -38,7 +38,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
     "@eslint/js": "^10",
-    "@nextcloud/eslint-config": "9.0.0-rc.8",
+    "@nextcloud/eslint-config": "^9.0.1",
     "@nextcloud/stylelint-config": "^3.0.1",
     "@nextcloud/webpack-vue-config": "^7",
     "eslint": "^10",
@@ -49,5 +49,10 @@
   "engines": {
     "node": "^20.0.0 || ^21.0.0 || ^22.0.0 || ^23.0.0 || ^24.0.0",
     "npm": "^10.0.0 || ^11.0.0"
+  },
+  "allowScripts": {
+    "@nextcloud/webpack-vue-config@7.1.0": true,
+    "core-js@3.51.0": true,
+    "@parcel/watcher@2.6.0": true
   }
 }
